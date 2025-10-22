@@ -1,0 +1,5 @@
+{
+  "name": "Agent Builder: Mission Control",
+  "description": "An interactive game to learn the basics of building AI agents. Assemble your agent by choosing a model, instructions, and tools, then test it on a mission!",
+  "requestFramePermissions": []
+}
